@@ -24,7 +24,6 @@ class ChangePasswordRequest extends Request {
 		return [
 			'old_password'			=>  'required',
 			'password'				=>	'required|alpha_num|min:6|confirmed',
-			'password_confirmation'	=>	'required|alpha_num|min:6',
 		];
 	}
 }
