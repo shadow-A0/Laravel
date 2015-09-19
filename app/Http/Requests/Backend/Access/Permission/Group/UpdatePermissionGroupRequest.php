@@ -15,7 +15,7 @@ class UpdatePermissionGroupRequest extends Request {
      */
     public function authorize()
     {
-        return true;
+        return access()->can('edit-permission-groups');
     }
 
     /**
