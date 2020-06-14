@@ -1,5 +1,5 @@
 @if ($model->isVerified())
     <span class="badge badge-success">@lang('Yes')</span>
 @else
-    <span class="badge badge-success">@lang('No')</span>
+    <span class="badge badge-danger">@lang('No')</span>
 @endif
